@@ -31,6 +31,9 @@ The journey progresses from Python basics to NumPy and now **Pandas for real-wor
     - [🏧 Project 1: Terminal ATM System](#-project-1-terminal-atm-system)
       - [🔹 Features](#-features)
       - [🔹 Concepts Applied](#-concepts-applied)
+    - [🛒 Project 2: E-commerce Data Auditor](#-project-2-e-commerce-data-auditor)
+      - [🔹 Features](#-features-1)
+      - [🔹 Concepts Applied](#-concepts-applied-1)
   - [🛠 Technologies Used](#-technologies-used)
   - [🎯 Learning Outcomes](#-learning-outcomes)
   - [📁 Repository Structure](#-repository-structure)
@@ -42,7 +45,7 @@ The journey progresses from Python basics to NumPy and now **Pandas for real-wor
 
 Focused on mastering core Python concepts required for backend logic and data manipulation.
 
-📄 **Notebook:** `phase1_python.ipynb`
+📄 **Notebook:** `notebooks/phase1_python.ipynb`
 
 ### ✅ Topics Covered
 - Variables and Data Types
@@ -64,7 +67,7 @@ Focused on mastering core Python concepts required for backend logic and data ma
 
 Introduced **NumPy**, the backbone of numerical computing in Python.
 
-📄 **Notebook:** `phase2_numpy.ipynb`
+📄 **Notebook:** `notebooks/phase2_numpy.ipynb`
 
 ### ✅ Topics Covered
 - NumPy vs Python Lists
@@ -85,7 +88,7 @@ Introduced **NumPy**, the backbone of numerical computing in Python.
 
 This phase focuses on **data manipulation and analysis using Pandas**, working with real-world datasets.
 
-📄 **Notebook:** `phase3_pandas.ipynb`
+📄 **Notebook:** `notebooks/phase3_pandas.ipynb`
 
 ### ✅ Topics Covered
 - Pandas Series and DataFrames
@@ -129,6 +132,28 @@ A command-line ATM simulation built using pure Python.
 
 ---
 
+### 🛒 Project 2: E-commerce Data Auditor
+
+📄 **File:** `projects/Project2_ecommerce_auditor.ipynb`
+💾 **Dataset:** `projects/project_datasets/ecommerce_data.csv`
+
+A Pandas-based tool designed to audit and clean raw sales data, simulating a real-world data quality check.
+
+#### 🔹 Features
+- Automated data loading from CSV
+- Null value detection and summary reports
+- Data type validation and conversion
+- Basic descriptive statistics of sales figures
+- Identification of duplicate transaction records
+
+#### 🔹 Concepts Applied
+- Pandas DataFrames
+- Data Cleaning (`isnull`, `dropna`, `fillna`)
+- File I/O
+- Data Inspection techniques
+
+---
+
 ## 🛠 Technologies Used
 
 - Python 3
@@ -152,11 +177,16 @@ A command-line ATM simulation built using pure Python.
 
 ```
 📦 100-days-data-science
- ┣ 📂 projects
- ┃ ┗ 📄 project1_terminal_atm.py
- ┣ 📂 notebooks
- ┃ ┗ 📄 phase3_pandas.ipynb
- ┣ 📄 README.md
+┣ 📂 projects
+┃ ┣ 📂 project_datasets
+┃ ┃ ┗ 📄 ecommerce_data.csv
+┃ ┣ 📄 project1_terminal_atm.py
+┃ ┗ 📄 Project2_ecommerce_auditor.ipynb
+┣ 📂 notebooks
+┃ ┣ 📄 phase1_python.ipynb
+┃ ┣ 📄 phase2_numpy.ipynb
+┃ ┗ 📄 phase3_pandas.ipynb
+┣ 📄 README.md
 ```
 
 ---
