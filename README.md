@@ -1,18 +1,19 @@
 # 💯 100 Days of Data Science Learning Journey
 
-![Python](https://img.shields.io/badge/Python-3.x-blue)
-![NumPy](https://img.shields.io/badge/NumPy-Fundamentals-orange)
-![Pandas](https://img.shields.io/badge/Pandas-Phase%203-yellow)
-![Status](https://img.shields.io/badge/Progress-Active-success)
-![Challenge](https://img.shields.io/badge/Challenge-100%20Days-brightgreen)
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
+![NumPy](https://img.shields.io/badge/NumPy-Fundamentals-orange?logo=numpy)
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Cleaning-yellow?logo=pandas)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-Visualization-11557c?logo=python)
+![Seaborn](https://img.shields.io/badge/Seaborn-Statistics-7c1155?logo=python)
+![Status](https://img.shields.io/badge/Status-Active-success)
 
 ---
 
 ## 🚀 Overview
 
-This repository documents my **100-Day Data Science Learning Challenge**, focused on building a strong foundation in **Python**, **data analysis**, and **numerical computing**, supported by **hands-on projects and notebooks**.
+This repository documents my **100-Day Data Science Learning Challenge**, focused on building a strong foundation in **Python**, **Data Analysis**, and **Numerical Computing**, supported by **hands-on projects and notebooks**.
 
-The journey progresses from Python basics to NumPy and now **Pandas for real-world data analysis**, preparing for Machine Learning and industry-ready data workflows.
+The journey progresses from Python basics to NumPy, Pandas for data cleaning, and now **Data Visualization** for storytelling, preparing for Machine Learning and industry-ready data workflows.
 
 ---
 
@@ -27,13 +28,14 @@ The journey progresses from Python basics to NumPy and now **Pandas for real-wor
     - [✅ Topics Covered](#-topics-covered-1)
   - [🐼 Phase 3: Pandas Fundamentals](#-phase-3-pandas-fundamentals)
     - [✅ Topics Covered](#-topics-covered-2)
+  - [📊 Phase 4: Data Visualization](#-phase-4-data-visualization)
+    - [✅ Topics Covered](#-topics-covered-3)
   - [📂 Projects](#-projects)
     - [🏧 Project 1: Terminal ATM System](#-project-1-terminal-atm-system)
+    - [🛒 Project 2: E-commerce Data Auditor](#-project-2-e-commerce-data-auditor)
+    - [📈 Project 3: E-Commerce Performance Dashboard](#-project-3-e-commerce-performance-dashboard)
       - [🔹 Features](#-features)
       - [🔹 Concepts Applied](#-concepts-applied)
-    - [🛒 Project 2: E-commerce Data Auditor](#-project-2-e-commerce-data-auditor)
-      - [🔹 Features](#-features-1)
-      - [🔹 Concepts Applied](#-concepts-applied-1)
   - [🛠 Technologies Used](#-technologies-used)
   - [🎯 Learning Outcomes](#-learning-outcomes)
   - [📁 Repository Structure](#-repository-structure)
@@ -50,16 +52,10 @@ Focused on mastering core Python concepts required for backend logic and data ma
 ### ✅ Topics Covered
 - Variables and Data Types
 - Arithmetic, Comparison & Logical Operators
-- Data Structures:
-  - Lists
-  - Tuples
-  - Dictionaries
-  - Sets
-- Control Flow:
-  - if / elif / else
-  - for & while loops
+- Data Structures (Lists, Tuples, Dictionaries, Sets)
+- Control Flow (if/else, loops)
 - Functions and Modular Programming
-- List, Set & Dictionary Comprehensions
+- Comprehensions (List, Dictionary)
 
 ---
 
@@ -71,86 +67,81 @@ Introduced **NumPy**, the backbone of numerical computing in Python.
 
 ### ✅ Topics Covered
 - NumPy vs Python Lists
-- Array creation (`array`, `arange`, `linspace`)
-- Random & fixed-value arrays
-- Array properties (`shape`, `ndim`, `dtype`, `size`)
+- Array creation and properties (`shape`, `ndim`, `dtype`)
 - Indexing, slicing & boolean masking
-- Copy vs View
-- Vectorized operations
-- Broadcasting
-- Aggregate functions
-- Reshaping arrays
+- Vectorized operations and Broadcasting
+- Aggregate functions and Reshaping
 - Universal functions (ufuncs)
 
 ---
 
 ## 🐼 Phase 3: Pandas Fundamentals
 
-This phase focuses on **data manipulation and analysis using Pandas**, working with real-world datasets.
+Focused on **data manipulation and analysis**, bridging raw data to meaningful insights.
 
 📄 **Notebook:** `notebooks/phase3_pandas.ipynb`
 
 ### ✅ Topics Covered
 - Pandas Series and DataFrames
-- Reading data from CSV and Excel files
-- Inspecting data (`head`, `tail`, `info`, `describe`)
-- Indexing and selection (`loc`, `iloc`)
-- Handling missing values
-- Filtering and sorting data
-- Column creation and transformation
-- Basic aggregations and groupby operations
-- Exporting cleaned data
+- Reading/Writing files (CSV, Excel)
+- Inspecting and Selecting data (`loc`, `iloc`)
+- **Data Cleaning:** Handling missing values and duplicates
+- Filtering, Sorting, and Transforming columns
+- GroupBy operations and Aggregations
 
-This phase bridges raw data to meaningful insights.
+---
+
+## 📊 Phase 4: Data Visualization
+
+Mastering the "Grammar of Graphics" to turn numbers into visual stories using **Matplotlib** and **Seaborn**.
+
+📄 **Notebook:** `notebooks/phase4_visualization.ipynb`
+
+### ✅ Topics Covered
+- **Matplotlib:** The Object-Oriented Interface (`Figure` vs `Axes`), Subplots, and Customization.
+- **Seaborn:** High-level statistical plotting (Relational, Distribution, Categorical).
+- **Advanced Plots:** Heatmaps (Correlation Matrices), Pair Plots, and Joint Plots.
+- **Styling:** Themes, Palettes, and Annotations for storytelling.
 
 ---
 
 ## 📂 Projects
 
 ### 🏧 Project 1: Terminal ATM System
-
 📄 **File:** `projects/project1_terminal_atm.py`
 
 A command-line ATM simulation built using pure Python.
-
-#### 🔹 Features
-- PIN-based login (3 attempts)
-- Balance inquiry
-- Deposit with validation
-- Withdraw with insufficient balance checks
-- Transaction statement history
-- Clear terminal screen
-- Secure logout
-
-#### 🔹 Concepts Applied
-- Functions & modular code
-- Conditional logic
-- Loops
-- Global vs local variables
-- Lists & tuples
-- User input validation
+- **Features:** PIN login, Balance inquiry, Deposit/Withdraw validation, Transaction history.
+- **Concepts:** Loops, Conditionals, Input Validation.
 
 ---
 
 ### 🛒 Project 2: E-commerce Data Auditor
-
 📄 **File:** `projects/Project2_ecommerce_auditor.ipynb`
 💾 **Dataset:** `projects/project_datasets/ecommerce_data.csv`
 
-A Pandas-based tool designed to audit and clean raw sales data, simulating a real-world data quality check.
+A Pandas-based tool to audit and clean raw sales data.
+- **Features:** Null value detection, Data type conversion, Duplicate removal, Summary statistics.
+- **Concepts:** `isnull()`, `dropna()`, `astype()`, Data Cleaning workflows.
+
+---
+
+### 📈 Project 3: E-Commerce Performance Dashboard
+📄 **File:** `projects/project3_ecommerce_dashboard.ipynb`
+
+A publication-quality dashboard analyzing business metrics on a single canvas.
 
 #### 🔹 Features
-- Automated data loading from CSV
-- Null value detection and summary reports
-- Data type validation and conversion
-- Basic descriptive statistics of sales figures
-- Identification of duplicate transaction records
+- **Sales Trends:** Time-series analysis of revenue over time.
+- **Category Analysis:** Bar charts identifying top-performing product categories.
+- **Regional Profit:** Box plots showing profit margin distribution by region.
+- **Correlation:** Scatter plots visualizing the relationship between Sales volume and Profit.
 
 #### 🔹 Concepts Applied
-- Pandas DataFrames
-- Data Cleaning (`isnull`, `dropna`, `fillna`)
-- File I/O
-- Data Inspection techniques
+- Multi-plot layouts (`plt.subplots`)
+- Semantic mapping with Seaborn (`hue`)
+- Data aggregation (`groupby`)
+- Advanced annotations and aesthetic styling
 
 ---
 
@@ -159,45 +150,43 @@ A Pandas-based tool designed to audit and clean raw sales data, simulating a rea
 - Python 3
 - NumPy
 - Pandas
-- Standard Python Libraries (`os`)
+- Matplotlib & Seaborn
+- Jupyter Notebooks
 
 ---
 
 ## 🎯 Learning Outcomes
 
 - Strong Python programming foundation
-- Practical NumPy & Pandas skills
-- Ability to clean, analyze, and manipulate data
+- Ability to clean, manipulate, and structure messy data
+- Competence in creating professional data visualizations
 - Confidence in real-world logic implementation
 - Solid base for Data Analyst & ML roles
 
 ---
 
 ## 📁 Repository Structure
-
-```
 📦 100-days-data-science
 ┣ 📂 projects
 ┃ ┣ 📂 project_datasets
 ┃ ┃ ┗ 📄 ecommerce_data.csv
 ┃ ┣ 📄 project1_terminal_atm.py
-┃ ┗ 📄 Project2_ecommerce_auditor.ipynb
-┣ 📂 notebooks
-┃ ┣ 📄 phase1_python.ipynb
+┃ ┣ 📄 Project2_ecommerce_auditor.ipynb
+┃ ┗ 📄 project3_ecommerce_dashboard.ipynb
+┣ 📂 notebooks ┃ ┣ 📄 phase1_python.ipynb
 ┃ ┣ 📄 phase2_numpy.ipynb
-┃ ┗ 📄 phase3_pandas.ipynb
+┃ ┣ 📄 phase3_pandas.ipynb
+┃ ┗ 📄 phase4_visualization.ipynb
 ┣ 📄 README.md
-```
 
 ---
 
 ## 📌 Next Steps
 
 Upcoming phases:
-- Data Visualization (Matplotlib & Seaborn)
-- Statistics for Data Science
-- Exploratory Data Analysis Projects
-- Machine Learning Fundamentals
+- 🧹 Advanced Data Cleaning (Regex, Outliers)
+- 📉 Statistics for Data Science (Probability, Hypothesis Testing)
+- 🤖 Machine Learning Fundamentals (Scikit-Learn)
 
 ---
 
